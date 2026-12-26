@@ -1,0 +1,11 @@
+{
+  "application": "Python Lab",
+  "settings": {
+    "section": "A",
+    "enabled": true,
+    "limits": {
+      "students": 30,
+      "duration": 120
+    }
+  }
+}
